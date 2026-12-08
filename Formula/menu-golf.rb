@@ -1,8 +1,8 @@
 class MenuGolf < Formula
   desc "Tiny 2D golf game in the macOS menu bar"
   homepage "https://github.com/jarzt-pham/golf-menu-bar"
-  url "https://github.com/jarzt-pham/golf-menu-bar/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "3d4e2b146f3d90f2dd11514fd1055d35975e2d1e03c48b91fa10928d6f39f2a1"
+  url "https://github.com/jarzt-pham/golf-menu-bar/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "a498f2cc22f5ebd273ab2ee1af7d0e1b7fe130b5b04816bcf47c9a130389bc8e"
 
   depends_on :macos
 
